@@ -1,0 +1,14 @@
+{
+    "name": "spilehx-settings",
+    "url": "https://github.com/spilehx/spilehx-settings",
+    "license": "NON-AI-MIT",
+    "tags": ["haxe", "spilehx", "settings", "macro"],
+    "description": "Project-owned settings scaffolding and typed compile-time settings aggregation.",
+    "version": "0.0.1",
+    "classPath": "src",
+    "contributors": ["spilehx"],
+    "releasenote": "Initial settings setup and aggregation macros.",
+    "dependencies": {
+        "spilehx-core": ""
+    }
+}
